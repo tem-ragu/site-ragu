@@ -7,6 +7,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         ferramenta: resolve(import.meta.dirname, 'ferramenta/index.html'),
+        calculadoraIfood: resolve(import.meta.dirname, 'calculadora-ifood/index.html'),
       },
     },
   },
