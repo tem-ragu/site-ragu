@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de preço para iFood: quanto cobrar no app | Ragù</title>
+  <meta name="description" content="Calculadora grátis: coloque o preço do balcão e as taxas do seu plano e descubra quanto cobrar no iFood para receber o mesmo valor em cada pedido.">
+  <meta name="theme-color" content="#C00425">
+  <link rel="canonical" href="https://www.temragu.com.br/calculadora-ifood">
+  <meta property="og:url" content="https://www.temragu.com.br/calculadora-ifood">
+  <meta property="og:title" content="Quanto cobrar no iFood? Calculadora grátis da Ragù">
+  <meta property="og:description" content="Coloque o preço do balcão e as taxas do seu plano. A calculadora mostra o preço certo no app e quanto você perde fazendo a conta do jeito mais comum.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Calculadora de preço para iFood",
+    "url": "https://www.temragu.com.br/calculadora-ifood",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calcula o preço de venda no iFood a partir do preço de balcão e das taxas do plano, para que o valor recebido em cada pedido seja o mesmo do balcão.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "publisher": { "@type": "Organization", "name": "Ragù Food Marketing", "url": "https://www.temragu.com.br/" }
+  }
+  </script>
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/calculadora.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a href="/">← ragù food marketing</a>
+    <nav aria-label="Calculadora">
+      <a href="#conta">por que dividir</a>
+      <a href="/ferramenta">a ferramenta</a>
+      <a class="pilula" href="https://app.temragu.com.br/">entrar</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="f-abertura c-abertura">
+      <div class="abertura-linha">
+        <div class="ferramenta-texto">
+          <span class="selo-bege">calculadora grátis</span>
+          <h1>quanto cobrar no ifood<br><span class="it">sem perder em cada pedido.</span></h1>
+        </div>
+        <div class="lado">
+          <p>Coloque o preço do balcão e as taxas do seu plano. A calculadora mostra o preço certo no app e quanto você perde fazendo a conta do jeito mais comum.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec claro" aria-labelledby="h-calc">
+      <h2 id="h-calc" class="sr-only">Calculadora</h2>
+      <div class="calc">
+        <form class="calc-form" data-calc novalidate>
+          <label>
+            <span>preço no balcão</span>
+            <span class="calc-campo"><span class="calc-prefixo">R$</span><input name="balcao" inputmode="decimal" autocomplete="off" placeholder="30,00" value="30,00"></span>
+            <small>O preço que você cobra de quem compra direto com você.</small>
+          </label>
+
+          <fieldset class="calc-entrega">
+            <legend>quem faz a entrega?</legend>
+            <label class="calc-opcao"><input type="radio" name="entrega" value="propria" checked> <span>a minha loja</span></label>
+            <label class="calc-opcao"><input type="radio" name="entrega" value="ifood"> <span>o iFood</span></label>
+          </fieldset>
+
+          <div class="calc-taxas">
+            <label>
+              <span>comissão do plano</span>
+              <span class="calc-campo"><input name="comissao" inputmode="decimal" autocomplete="off" value="12"><span class="calc-sufixo">%</span></span>
+            </label>
+            <label>
+              <span>pagamento online</span>
+              <span class="calc-campo"><input name="online" inputmode="decimal" autocomplete="off" value="3,2"><span class="calc-sufixo">%</span></span>
+            </label>
+            <label>
+              <span>antecipação do repasse</span>
+              <span class="calc-campo"><input name="antecipacao" inputmode="decimal" autocomplete="off" value="0"><span class="calc-sufixo">%</span></span>
+              <small>Só se você antecipa. Se não, deixe 0.</small>
+            </label>
+          </div>
+          <small class="calc-aviso">As taxas que já vêm preenchidas são as de referência dos planos do iFood. As suas podem ser diferentes: confira na área financeira do portal do parceiro.</small>
+
+          <label>
+            <span>pedidos por mês <em>(opcional)</em></span>
+            <span class="calc-campo"><input name="pedidos" inputmode="numeric" autocomplete="off" placeholder="ex.: 500"></span>
+            <small>Para mostrar quanto a conta errada custa no mês.</small>
+          </label>
+        </form>
+
+        <div class="calc-resultado" aria-live="polite" data-resultado>
+          <p class="calc-erro" data-erro hidden></p>
+          <div data-ok>
+            <span class="rotulo">preço no iFood</span>
+            <p class="calc-preco" data-preco>R$ 0,00</p>
+            <p class="calc-sub" data-aumento></p>
+
+            <table class="calc-tabela">
+              <tbody>
+                <tr><td>o cliente paga no app</td><td data-t-app></td></tr>
+                <tr><td data-t-taxa-rotulo>o iFood fica com</td><td data-t-taxa></td></tr>
+                <tr class="calc-total"><td>sobra para você</td><td data-t-sobra></td></tr>
+              </tbody>
+            </table>
+
+            <div class="calc-errado">
+              <span class="rotulo">se você só somasse a taxa</span>
+              <p>Somando <b data-e-taxa></b> ao preço do balcão, você cobraria <b data-e-preco></b>. O iFood tira a parte dele e sobram <b data-e-sobra></b>.</p>
+              <p class="calc-perda" data-e-perda></p>
+              <p class="calc-perda-mes" data-e-mes hidden></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conta" class="sec" aria-labelledby="h-conta">
+      <div class="testes-grade">
+        <h2 id="h-conta" class="titulo-l">a taxa não vai em cima do preço.<br><span class="it">ela sai de dentro dele.</span></h2>
+        <div class="calc-explica">
+          <p>O jeito mais comum é somar a porcentagem da taxa ao preço. O problema é que o iFood tira a porcentagem do preço <b>novo</b>, que é maior. Então ele leva mais do que você somou, e a diferença sai do seu bolso em cada pedido.</p>
+          <p>O jeito certo é dividir. Se a taxa total é 18%, sobram 82% para você. Então divide o preço do balcão por 0,82.</p>
+          <p class="calc-exemplo">R$ 30 ÷ 0,82 = <b>R$ 36,59</b>. O iFood fica com 18% (R$ 6,59) e sobram os seus R$ 30.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec cereja" aria-labelledby="h-antes">
+      <h2 id="h-antes" class="titulo-l">antes de mudar o preço no app</h2>
+      <div class="colunas">
+        <div>
+          <span class="rotulo">01</span>
+          <p class="etapa-sub">o preço do balcão precisa estar certo.</p>
+          <p class="etapa-corpo">A conta protege o preço que você colocou. Se ele não paga os ingredientes, a embalagem, o imposto e ainda deixa margem, a calculadora só leva o prejuízo para o app. Embalagem de delivery é o custo que mais fica de fora.</p>
+        </div>
+        <div>
+          <span class="rotulo">02</span>
+          <p class="etapa-sub">frete grátis e cupom também custam.</p>
+          <p class="etapa-corpo">Some quanto você gastou com frete grátis e cupom no mês e divida pelo número de pedidos. Esse valor por pedido também precisa ser pago, e dá para distribuir entre os itens do pedido mais comum em vez de aumentar o cardápio todo.</p>
+        </div>
+        <div>
+          <span class="rotulo">03</span>
+          <p class="etapa-sub">o cliente paga esse preço?</p>
+          <p class="etapa-corpo">A conta mostra o preço certo, não se o cliente aceita. Quando o preço fica alto demais, a resposta pode estar em combos, em outro tamanho de porção ou em levar o cliente para o seu canal próprio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec claro" aria-labelledby="h-app">
+      <div class="ponte-grade">
+        <h2 id="h-app" class="titulo-l">a calculadora resolve um produto.<br><span class="it vermelho">o tem ragù resolve o cardápio inteiro.</span></h2>
+        <div class="ponte-texto calc-ponte">
+          <p>Ficha técnica com o custo real de cada produto, preço sugerido, preço por canal de venda e o alerta de quando um insumo sobe. Você descobre se o preço do balcão está certo antes de levar ele para o app.</p>
+          <div class="acoes">
+            <a class="btn btn-vermelho" href="https://app.temragu.com.br/">testar 30 dias grátis →</a>
+            <a class="btn btn-borda" href="/ferramenta">conhecer a ferramenta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-grade">
+      <div class="rodape-marca">
+        <img src="/brand/ragu-logo-tagline-rodape.png" alt="Ragù Food Marketing" width="600" height="265" loading="lazy">
+        <p>Uma ferramenta grátis da Ragù Food Marketing.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <span class="titulo-col">site</span>
+        <a href="/">início</a>
+        <a href="/ferramenta">a ferramenta</a>
+        <a href="/calculadora-ifood">calculadora do iFood</a>
+        <a href="/#fala">contato</a>
+      </nav>
+      <div class="rodape-col">
+        <span class="titulo-col">contato</span>
+        <a href="https://wa.me/5548988730018" target="_blank" rel="noopener noreferrer">whatsapp</a>
+        <a href="mailto:tem.ragu@gmail.com">e-mail</a>
+        <a href="https://www.instagram.com/tem.ragu/" target="_blank" rel="noopener noreferrer">instagram</a>
+        <a href="https://app.temragu.com.br/">entrar na ferramenta</a>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <span>© <span data-ano>2026</span> Ragù Food Marketing. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+</body>
+</html>
