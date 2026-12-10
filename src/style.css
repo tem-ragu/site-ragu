@@ -311,7 +311,7 @@ ul, ol { padding: 0; list-style: none; }
 .calc-perda-mes { font-size: 16px; font-weight: 700; color: var(--rosa); }
 .calc-erro { font-size: 19px; font-weight: 600; }
 .calc-explica { display: flex; flex-direction: column; gap: 18px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; }
-.calc-exemplo { padding: 18px 20px; border: 1.5px solid var(--bege); border-radius: 16px; }
+.calc-exemplo { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; border: 1.5px solid var(--bege); border-radius: 16px; }
 .calc-ponte p { color: var(--tinta-suave); }
 @media (max-width: 860px) { .calc-resultado { position: static; } }
 .calc-explica p { color: var(--bege); }

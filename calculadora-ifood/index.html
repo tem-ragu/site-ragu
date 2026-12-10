@@ -62,7 +62,7 @@
         <form class="calc-form" data-calc novalidate>
           <label>
             <span>preço no balcão</span>
-            <span class="calc-campo"><span class="calc-prefixo">R$</span><input name="balcao" inputmode="decimal" autocomplete="off" placeholder="30,00" value="30,00"></span>
+            <span class="calc-campo"><span class="calc-prefixo">R$</span><input name="balcao" inputmode="decimal" autocomplete="off" placeholder="40,00" value="40,00"></span>
             <small>O preço que você cobra de quem compra direto com você.</small>
           </label>
 
@@ -124,32 +124,36 @@
 
     <section id="conta" class="sec" aria-labelledby="h-conta">
       <div class="testes-grade">
-        <h2 id="h-conta" class="titulo-l">a taxa não vai em cima do preço.<br><span class="it">ela sai de dentro dele.</span></h2>
+        <h2 id="h-conta" class="titulo-l">por que somar a taxa<br><span class="it">não fecha a conta.</span></h2>
         <div class="calc-explica">
-          <p>O jeito mais comum é somar a porcentagem da taxa ao preço. O problema é que o iFood tira a porcentagem do preço <b>novo</b>, que é maior. Então ele leva mais do que você somou, e a diferença sai do seu bolso em cada pedido.</p>
-          <p>O jeito certo é dividir. Se a taxa total é 18%, sobram 82% para você. Então divide o preço do balcão por 0,82.</p>
-          <p class="calc-exemplo">R$ 30 ÷ 0,82 = <b>R$ 36,59</b>. O iFood fica com 18% (R$ 6,59) e sobram os seus R$ 30.</p>
+          <p>O iFood cobra a taxa sobre o preço que o cliente paga no app, e não sobre o seu preço de balcão. Quando você aumenta o preço para cobrir a taxa, a taxa aumenta junto. Por isso, somar a porcentagem sempre deixa você um pouco abaixo do que queria receber.</p>
+          <p>Para acertar, pense no que sobra. No plano com entrega própria, as taxas somam 15,2%. Então, de cada real vendido no app, sobram R$ 0,848 para você. O preço certo é o valor do balcão dividido por 0,848.</p>
+          <div class="calc-exemplo">
+            <p>Uma torta que custa <b>R$ 40</b> no balcão:</p>
+            <p>Somando 15,2%, ela iria para R$ 46,08. O iFood fica com R$ 7,00 e sobram R$ 39,08.</p>
+            <p>Dividindo, ela vai para <b>R$ 47,17</b>. O iFood fica com R$ 7,17 e sobram os <b>R$ 40</b> do balcão.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="sec cereja" aria-labelledby="h-antes">
-      <h2 id="h-antes" class="titulo-l">antes de mudar o preço no app</h2>
+      <h2 id="h-antes" class="titulo-l">o que a calculadora não vê</h2>
       <div class="colunas">
         <div>
           <span class="rotulo">01</span>
-          <p class="etapa-sub">o preço do balcão precisa estar certo.</p>
-          <p class="etapa-corpo">A conta protege o preço que você colocou. Se ele não paga os ingredientes, a embalagem, o imposto e ainda deixa margem, a calculadora só leva o prejuízo para o app. Embalagem de delivery é o custo que mais fica de fora.</p>
+          <p class="etapa-sub">os custos que vêm por pedido.</p>
+          <p class="etapa-corpo">Sacola, lacre, sachê, a entrega quando é sua. Esses custos não são porcentagem: eles acontecem uma vez em cada pedido, seja ele de um item ou de cinco. Quem resolve isso é o pedido mínimo, não o preço de cada produto.</p>
         </div>
         <div>
           <span class="rotulo">02</span>
-          <p class="etapa-sub">frete grátis e cupom também custam.</p>
-          <p class="etapa-corpo">Some quanto você gastou com frete grátis e cupom no mês e divida pelo número de pedidos. Esse valor por pedido também precisa ser pago, e dá para distribuir entre os itens do pedido mais comum em vez de aumentar o cardápio todo.</p>
+          <p class="etapa-sub">o preço no app também é vitrine.</p>
+          <p class="etapa-corpo">No app, o cliente compara você com dezenas de lojas na mesma tela. Um preço mais alto precisa vir acompanhado de uma boa foto, de uma descrição que explique o produto e, muitas vezes, de um combo que faça a conta valer a pena para quem compra.</p>
         </div>
         <div>
           <span class="rotulo">03</span>
-          <p class="etapa-sub">o cliente paga esse preço?</p>
-          <p class="etapa-corpo">A conta mostra o preço certo, não se o cliente aceita. Quando o preço fica alto demais, a resposta pode estar em combos, em outro tamanho de porção ou em levar o cliente para o seu canal próprio.</p>
+          <p class="etapa-sub">cada canal tem a sua conta.</p>
+          <p class="etapa-corpo">iFood, 99Food e o seu próprio WhatsApp cobram taxas diferentes, então cada um tem o seu preço certo. No canal próprio, sem comissão, dá para cobrar menos e ainda ganhar mais. Isso vira um bom motivo para o cliente pedir direto com você.</p>
         </div>
       </div>
     </section>
