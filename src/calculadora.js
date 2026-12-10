@@ -65,13 +65,13 @@ if (form && out) {
     $('[data-e-preco]').textContent = brl.format(errado);
     $('[data-e-sobra]').textContent = brl.format(sobraErrado);
     $('[data-e-perda]').textContent = perda >= 0.005
-      ? `São ${brl.format(perda)} a menos em cada pedido, sem você perceber.`
+      ? `São ${brl.format(perda)} a menos em cada unidade vendida, sem você perceber.`
       : 'Com essa taxa, a diferença é pequena.';
 
     const mes = $('[data-e-mes]');
     if (Number.isFinite(pedidos) && pedidos > 0 && perda >= 0.005) {
       const n = Math.round(pedidos);
-      mes.textContent = `Em ${n.toLocaleString('pt-BR')} pedidos por mês, isso dá ${brl.format(perda * n)}.`;
+      mes.textContent = `Em ${n.toLocaleString('pt-BR')} unidades vendidas por mês, isso dá ${brl.format(perda * n)}.`;
       mes.hidden = false;
     } else {
       mes.hidden = true;
