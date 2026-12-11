@@ -318,3 +318,4 @@ ul, ol { padding: 0; list-style: none; }
 .calc-explica b { color: #FFFFFF; }
 .nowrap { white-space: nowrap; }
 .calc-formula { font-size: 15px; opacity: .8; }
+.duvidas details p:has(+ p) { margin-bottom: 12px; }
