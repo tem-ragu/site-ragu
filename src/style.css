@@ -316,3 +316,5 @@ ul, ol { padding: 0; list-style: none; }
 @media (max-width: 860px) { .calc-resultado { position: static; } }
 .calc-explica p { color: var(--bege); }
 .calc-explica b { color: #FFFFFF; }
+.nowrap { white-space: nowrap; }
+.calc-formula { font-size: 15px; opacity: .8; }
