@@ -319,3 +319,13 @@ ul, ol { padding: 0; list-style: none; }
 .nowrap { white-space: nowrap; }
 .calc-formula { font-size: 15px; opacity: .8; }
 .duvidas details p:has(+ p) { margin-bottom: 12px; }
+.calc-numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.calc-numeros[hidden] { display: none; }
+.calc-num { background: var(--bege); color: var(--vermelho); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.calc-num-valor { font-size: clamp(30px, 3.6vw, 40px); font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.calc-num-rotulo { font-size: 14px; font-weight: 600; color: var(--tinta); line-height: 1.3; }
+.calc-num-vazio { background: rgba(241,230,210,.12); color: var(--bege); }
+.calc-num-vazio .calc-num-rotulo { color: var(--rosa-claro); font-weight: 500; }
+.calc-pequena { font-size: 16px; }
+.calc-num { min-width: 0; }
+@media (max-width: 560px) { .calc-numeros { grid-template-columns: 1fr; } }

@@ -114,8 +114,17 @@
             <div class="calc-errado">
               <span class="rotulo">se você só somasse a taxa</span>
               <p>Somando <b data-e-taxa></b> ao preço do balcão, o preço de venda no app seria <b data-e-preco></b>. Depois das taxas, você receberia <b data-e-sobra></b>.</p>
-              <p class="calc-perda" data-e-perda></p>
-              <p class="calc-perda-mes" data-e-mes hidden></p>
+              <div class="calc-numeros" data-e-numeros>
+                <div class="calc-num">
+                  <span class="calc-num-valor" data-e-perda></span>
+                  <span class="calc-num-rotulo">a menos em cada unidade vendida</span>
+                </div>
+                <div class="calc-num calc-num-mes">
+                  <span class="calc-num-valor" data-e-mes></span>
+                  <span class="calc-num-rotulo" data-e-mes-rotulo></span>
+                </div>
+              </div>
+              <p class="calc-pequena" data-e-pequena hidden>Com essas taxas, a diferença é pequena.</p>
             </div>
           </div>
         </div>
