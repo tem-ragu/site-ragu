@@ -48,9 +48,11 @@ if (form && out) {
     const fica = preco * (taxa / 100);
     const sobra = preco - fica;
 
-    const errado = balcao * (1 + taxa / 100);
-    const sobraErrado = errado * fator;
-    const perda = balcao - sobraErrado;
+    // Valores em centavos, como aparecem no extrato: preço, taxa e repasse.
+    const cent = (n) => Math.round(n * 100) / 100;
+    const errado = cent(balcao * (1 + taxa / 100));
+    const sobraErrado = cent(errado - cent(errado * (taxa / 100)));
+    const perda = cent(balcao - sobraErrado);
 
     $('[data-erro]').hidden = true;
     $('[data-ok]').hidden = false;
@@ -64,17 +66,22 @@ if (form && out) {
     $('[data-e-taxa]').textContent = pct(taxa);
     $('[data-e-preco]').textContent = brl.format(errado);
     $('[data-e-sobra]').textContent = brl.format(sobraErrado);
-    $('[data-e-perda]').textContent = perda >= 0.005
-      ? `São ${brl.format(perda)} a menos em cada unidade vendida, sem você perceber.`
-      : 'Com essa taxa, a diferença é pequena.';
+    const temPerda = perda >= 0.01;
+    $('[data-e-numeros]').hidden = !temPerda;
+    $('[data-e-pequena]').hidden = temPerda;
+    $('[data-e-perda]').textContent = brl.format(perda);
 
     const mes = $('[data-e-mes]');
-    if (Number.isFinite(pedidos) && pedidos > 0 && perda >= 0.005) {
+    const mesRotulo = $('[data-e-mes-rotulo]');
+    if (Number.isFinite(pedidos) && pedidos > 0) {
       const n = Math.round(pedidos);
-      mes.textContent = `Em ${n.toLocaleString('pt-BR')} unidades vendidas por mês, isso dá ${brl.format(perda * n)}.`;
-      mes.hidden = false;
+      mes.textContent = brl.format(cent(perda * n));
+      mesRotulo.textContent = `a menos por mês, em ${n.toLocaleString('pt-BR')} unidades vendidas`;
+      mes.parentElement.classList.remove('calc-num-vazio');
     } else {
-      mes.hidden = true;
+      mes.textContent = '—';
+      mesRotulo.textContent = 'por mês: informe as unidades vendidas por mês para ver';
+      mes.parentElement.classList.add('calc-num-vazio');
     }
 
     if (!registrado) { registrado = true; track('calculadora_ifood'); }
