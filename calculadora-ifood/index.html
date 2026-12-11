@@ -48,7 +48,7 @@
       <div class="abertura-linha">
         <div class="ferramenta-texto">
           <span class="selo-bege">calculadora grátis</span>
-          <h1>quanto cobrar no ifood<br><span class="it">para compensar as taxas?</span></h1>
+          <h1>quanto cobrar<br>no ifood<br><span class="it">para compensar<br>as taxas?</span></h1>
         </div>
         <div class="lado">
           <p>Informe o preço praticado no balcão e as taxas do seu plano para descobrir quanto cobrar no iFood sem perder parte do valor da venda para essas taxas.</p>
@@ -87,7 +87,7 @@
               <small>Só se você antecipa. Se não, deixe 0.</small>
             </label>
           </div>
-          <small class="calc-aviso">As taxas que já vêm preenchidas são as de referência dos planos do iFood. As suas podem ser diferentes: confira na área financeira do portal do parceiro.</small>
+          <small class="calc-aviso">As taxas que já vêm preenchidas são as divulgadas pelo iFood para os planos Básico e Entrega. As suas podem ser diferentes: confira na área financeira do portal do parceiro. A taxa de pagamento online vale para os pedidos pagos pelo app. A mensalidade do plano não entra nesta conta, porque é um custo fixo do mês, e não de cada venda.</small>
 
           <label>
             <span>quantidade de unidades vendidas por mês <em>(opcional)</em></span>
@@ -99,13 +99,13 @@
         <div class="calc-resultado" aria-live="polite" data-resultado>
           <p class="calc-erro" data-erro hidden></p>
           <div data-ok>
-            <span class="rotulo">preço no iFood</span>
+            <span class="rotulo">preço necessário para compensar as taxas</span>
             <p class="calc-preco" data-preco>R$ 0,00</p>
             <p class="calc-sub" data-aumento></p>
 
             <table class="calc-tabela">
               <tbody>
-                <tr><td>o cliente paga no app</td><td data-t-app></td></tr>
+                <tr><td>preço de venda do produto no app</td><td data-t-app></td></tr>
                 <tr><td data-t-taxa-rotulo>o iFood fica com</td><td data-t-taxa></td></tr>
                 <tr class="calc-total"><td>sobra para você</td><td data-t-sobra></td></tr>
               </tbody>
@@ -113,7 +113,7 @@
 
             <div class="calc-errado">
               <span class="rotulo">se você só somasse a taxa</span>
-              <p>Somando <b data-e-taxa></b> ao preço do balcão, você cobraria <b data-e-preco></b>. O iFood tira a parte dele e sobram <b data-e-sobra></b>.</p>
+              <p>Somando <b data-e-taxa></b> ao preço do balcão, o preço de venda no app seria <b data-e-preco></b>. Depois das taxas, você receberia <b data-e-sobra></b>.</p>
               <p class="calc-perda" data-e-perda></p>
               <p class="calc-perda-mes" data-e-mes hidden></p>
             </div>
@@ -126,12 +126,13 @@
       <div class="testes-grade">
         <h2 id="h-conta" class="titulo-l">por que somar a taxa<br><span class="it">não fecha a conta.</span></h2>
         <div class="calc-explica">
-          <p>O iFood cobra a taxa sobre o preço que o cliente paga no app, e não sobre o seu preço de balcão. Quando você aumenta o preço para cobrir a taxa, a taxa aumenta junto. Por isso, somar a porcentagem sempre deixa você um pouco abaixo do que queria receber.</p>
-          <p>Para acertar, pense no que sobra. No plano com entrega própria, as taxas somam 15,2%. Então, de cada real vendido no app, sobram R$ 0,848 para você. O preço certo é o valor do balcão dividido por 0,848.</p>
+          <p>O iFood calcula a taxa em cima do preço de venda do produto no app, e não em cima do preço do balcão. Então, quando você aumenta o preço para cobrir a taxa, a taxa também aumenta. Por isso, somar a porcentagem ao preço do balcão sempre faz você receber um pouco menos do que queria.</p>
+          <p>A conta certa é feita ao contrário: parte do valor que você quer receber e encontra o preço que, depois de descontadas as taxas, chega exatamente nesse valor. É essa conta que a calculadora faz.</p>
           <div class="calc-exemplo">
-            <p>Uma torta que custa <b>R$ 40</b> no balcão:</p>
-            <p>Somando 15,2%, ela iria para R$ 46,08. O iFood fica com R$ 7,00 e sobram R$ 39,08.</p>
-            <p>Dividindo, ela vai para <b>R$ 47,17</b>. O iFood fica com R$ 7,17 e sobram os <b>R$ 40</b> do balcão.</p>
+            <p>Uma torta que custa <b>R$ 40</b> no balcão, no plano com entrega própria (15,2% de taxas):</p>
+            <p><b>Somando 15,2%:</b> o preço de venda no app fica em R$ 46,08. O iFood desconta R$ 7,00 e você recebe R$ 39,08.</p>
+            <p><b>Com a calculadora:</b> o preço de venda no app fica em <b>R$ 47,17</b>. O iFood desconta R$ 7,17 e você recebe os <b>R$ 40</b> do balcão.</p>
+            <p class="calc-formula">Para quem quiser a fórmula: preço do balcão ÷ (1 − taxas). No exemplo, R$ 40 ÷ (1 − 0,152) = R$ 47,17.</p>
           </div>
         </div>
       </div>
@@ -148,7 +149,7 @@
         </div>
         <div>
           <span class="rotulo">02</span>
-          <p class="etapa-sub">o preço no app também é vitrine.</p>
+          <p class="etapa-sub">o cardápio no app é a sua vitrine.</p>
           <p class="etapa-corpo">No app, o cliente compara você com dezenas de lojas na mesma tela. Boas fotos, descrições claras e combos bem estruturados ajudam a comunicar o valor dos seus produtos e a tornar sua oferta mais atrativa.</p>
         </div>
         <div>
@@ -162,7 +163,7 @@
 
     <section class="sec claro" aria-labelledby="h-app">
       <div class="ponte-grade">
-        <h2 id="h-app" class="titulo-l">compensar as taxas é só<br><span class="it vermelho">uma parte da precificação.</span></h2>
+        <h2 id="h-app" class="titulo-l">compensar as<br>taxas é só<br><span class="it vermelho">uma parte da precificação.</span></h2>
         <div class="ponte-texto calc-ponte">
           <p>Com o Tem Ragù, você calcula o custo de cada receita, acompanha o CMV teórico, analisa suas margens e define preços para diferentes canais de venda.</p>
           <p>Antes de levar o preço do balcão para o delivery, descubra se ele faz sentido para o seu negócio.</p>
@@ -179,7 +180,7 @@
     <div class="rodape-grade">
       <div class="rodape-marca">
         <img src="/brand/ragu-logo-tagline-rodape.png" alt="Ragù Food Marketing" width="600" height="265" loading="lazy">
-        <p>Uma ferramenta grátis da Ragù Food Marketing.</p>
+        <p>Uma ferramenta grátis<br>da <span class="nowrap">Ragù Food Marketing</span>.</p>
       </div>
       <nav aria-label="Rodapé">
         <span class="titulo-col">site</span>

@@ -55,7 +55,7 @@ if (form && out) {
     $('[data-erro]').hidden = true;
     $('[data-ok]').hidden = false;
     $('[data-preco]').textContent = brl.format(preco);
-    $('[data-aumento]').textContent = `${pct(Math.round((preco / balcao - 1) * 1000) / 10)} a mais que o balcão. A conta: ${brl.format(balcao)} ÷ ${fator.toLocaleString('pt-BR', { maximumFractionDigits: 4 })}.`;
+    $('[data-aumento]').textContent = `${pct(Math.round((preco / balcao - 1) * 1000) / 10)} a mais que o preço do balcão.`;
     $('[data-t-app]').textContent = brl.format(preco);
     $('[data-t-taxa-rotulo]').textContent = `o iFood fica com ${pct(taxa)}`;
     $('[data-t-taxa]').textContent = `− ${brl.format(fica)}`;
