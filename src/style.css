@@ -299,6 +299,10 @@ ul, ol { padding: 0; list-style: none; }
 .calc-taxas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .calc-aviso { margin-top: -10px; }
 .calc-resultado { background: var(--vermelho); color: var(--bege); border-radius: 24px; padding: clamp(24px, 3.4vw, 40px); position: sticky; top: 24px; }
+.calc-whats { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.22); }
+.calc-whats p { margin: 0 0 14px; font-size: 16px; line-height: 1.45; }
+.calc-whats .btn { display: block; text-align: center; }
+.calc-whats .btn:hover { background: #FFFFFF; }
 .calc-resultado .rotulo { display: block; color: var(--rosa-claro); }
 .calc-preco { font-size: clamp(56px, 7vw, 96px); font-weight: 800; letter-spacing: -0.045em; line-height: 1; margin: 8px 0 10px; }
 .calc-sub { font-size: 16px; color: var(--rosa-claro); }
