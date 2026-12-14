@@ -333,3 +333,5 @@ ul, ol { padding: 0; list-style: none; }
 .calc-pequena { font-size: 16px; }
 .calc-num { min-width: 0; }
 @media (max-width: 560px) { .calc-numeros { grid-template-columns: 1fr; } }
+
+.f-abertura .garantias { margin: 14px 0 0; font-size: 14px; opacity: .8; }
