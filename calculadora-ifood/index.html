@@ -67,7 +67,7 @@
         <form class="calc-form" data-calc novalidate>
           <label>
             <span>preço no balcão</span>
-            <span class="calc-campo"><span class="calc-prefixo">R$</span><input name="balcao" inputmode="decimal" autocomplete="off" placeholder="40,00" value="40,00"></span>
+            <span class="calc-campo"><span class="calc-prefixo">R$</span><input name="balcao" inputmode="decimal" autocomplete="off" placeholder="ex.: 40,00"></span>
             <small>O preço que você cobra de quem compra direto com você.</small>
           </label>
 
@@ -86,11 +86,11 @@
               <span>pagamento online</span>
               <span class="calc-campo"><input name="online" inputmode="decimal" autocomplete="off" value="3,2"><span class="calc-sufixo">%</span></span>
             </label>
-            <label>
-              <span>antecipação do repasse</span>
-              <span class="calc-campo"><input name="antecipacao" inputmode="decimal" autocomplete="off" value="0"><span class="calc-sufixo">%</span></span>
-              <small>Só se você antecipa. Se não, deixe 0.</small>
-            </label>
+            <div class="calc-antecipa">
+              <label for="calc-antecipacao">antecipação do repasse</label>
+              <span class="calc-campo"><input id="calc-antecipacao" name="antecipacao" inputmode="decimal" autocomplete="off" value="1,99" disabled><span class="calc-sufixo">%</span></span>
+              <label class="calc-check"><input type="checkbox" name="antecipa"> <span>eu antecipo o repasse</span></label>
+            </div>
           </div>
           <small class="calc-aviso">As taxas que já vêm preenchidas são as divulgadas pelo iFood para os planos Básico e Entrega. As suas podem ser diferentes: confira na área financeira do portal do parceiro. A taxa de pagamento online vale para os pedidos pagos pelo app. A mensalidade do plano não entra nesta conta, porque é um custo fixo do mês, e não de cada venda.</small>
 

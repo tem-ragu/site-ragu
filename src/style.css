@@ -296,6 +296,10 @@ ul, ol { padding: 0; list-style: none; }
 .calc-opcao { flex-direction: row !important; align-items: center; gap: 10px !important; padding: 14px 18px; border: 1.5px solid var(--tinta); border-radius: 999px; cursor: pointer; font-weight: 600 !important; font-size: 16px !important; }
 .calc-opcao:has(input:checked) { background: var(--tinta); color: var(--bege); }
 .calc-opcao input { accent-color: var(--vermelho); width: 18px; height: 18px; margin: 0; }
+.calc-antecipa { display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700; }
+.calc-antecipa .calc-campo:has(input:disabled) { opacity: .45; }
+.calc-form .calc-check { flex-direction: row; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; cursor: pointer; min-height: 32px; }
+.calc-check input { accent-color: var(--vermelho); width: 18px; height: 18px; margin: 0; }
 .calc-taxas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .calc-aviso { margin-top: -10px; }
 .calc-resultado { background: var(--vermelho); color: var(--bege); border-radius: 24px; padding: clamp(24px, 3.4vw, 40px); position: sticky; top: 24px; }
