@@ -39,10 +39,10 @@ function mostrarAviso() {
   aviso.setAttribute('role', 'region');
   aviso.setAttribute('aria-label', 'Aviso de cookies');
   aviso.innerHTML = `
-    <p>Usamos cookies do Google Analytics para entender como as pessoas usam o site. Tudo bem?</p>
+    <p>Usamos cookies para melhorar a sua experiência e entender como o site é usado. Você aceita?</p>
     <div class="aviso-cookies-botoes">
-      <button type="button" data-escolha="denied">recusar</button>
-      <button type="button" data-escolha="granted" class="aceitar">aceitar</button>
+      <button type="button" data-escolha="denied">Recusar</button>
+      <button type="button" data-escolha="granted" class="aceitar">Aceitar</button>
     </div>`;
   aviso.addEventListener('click', (e) => {
     const escolha = e.target.closest('[data-escolha]')?.getAttribute('data-escolha');
