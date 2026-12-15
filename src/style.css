@@ -303,6 +303,9 @@ ul, ol { padding: 0; list-style: none; }
 .calc-taxas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .calc-aviso { margin-top: -10px; }
 .calc-resultado { background: var(--vermelho); color: var(--bege); border-radius: 24px; padding: clamp(24px, 3.4vw, 40px); position: sticky; top: 24px; }
+.calc-limite { margin: 14px 0 4px; padding: 12px 14px; border-radius: 10px; background: rgba(255,255,255,.12); font-size: 14px; line-height: 1.45; }
+.calc-limite p { margin: 0; }
+.calc-limite p + p { margin-top: 6px; font-weight: 700; }
 .calc-whats { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.22); }
 .calc-whats p { margin: 0 0 14px; font-size: 16px; line-height: 1.45; }
 .calc-whats .btn { display: block; text-align: center; }

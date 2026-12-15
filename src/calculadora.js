@@ -32,9 +32,7 @@ if (form && out) {
 
   const calcular = () => {
     const balcao = campo('balcao');
-    const antecipa = form.elements.antecipa.checked;
-    const taxas = ['comissao', 'online', 'antecipacao'].map((n) => {
-      if (n === 'antecipacao' && !antecipa) return 0;
+    const taxas = ['comissao', 'online'].map((n) => {
       const v = campo(n);
       return Number.isFinite(v) ? v : 0;
     });
@@ -91,10 +89,6 @@ if (form && out) {
 
   form.addEventListener('input', calcular);
   form.addEventListener('change', (e) => {
-    if (e.target.name === 'antecipa') {
-      form.elements.antecipacao.disabled = !e.target.checked;
-      calcular();
-    }
     if (e.target.name === 'entrega') {
       form.elements.comissao.value = COMISSAO[e.target.value] ?? form.elements.comissao.value;
       calcular();
